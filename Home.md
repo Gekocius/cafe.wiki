@@ -4,4 +4,4 @@ Use Case diagram
 
 Use Case details
 
-Class Diagram
+[Class Diagram](https://github.com/Gekocius/cafe/wiki/Class-diagram)
