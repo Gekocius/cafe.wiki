@@ -1,4 +1,4 @@
 ## Správce
-![](https://github.com/Gekocius/cafe/blob/master/bpmn_spravca.jpg)
+![alt bpmn_spravce](https://github.com/Gekocius/cafe/blob/master/bpmn_spravca.jpg)
 ## Uživatel
-![](https://github.com/Gekocius/cafe/blob/master/bpmn_uzivatel.jpg)
+![alt bpmn_uzivatel](https://github.com/Gekocius/cafe/blob/master/bpmn_uzivatel.jpg)
