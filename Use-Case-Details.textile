@@ -1,0 +1,160 @@
+
+| *Název případu užití:*|\4. *Vyhledání kaváren* |
+| Identifikace případu užití: |\4. UC1|
+|Cíl případu užití: |\4. Nalézt požadovanú kavárnu v databázi kaváren |
+|Primárni aktéř(ři): |\4. Uživatel|
+| Pomocný aktéř(ři):|\4. - |
+| Vstupní podmínky: |\4. -|
+|Výstupní podmínky: |\4. Seznam kaváren |
+|/4.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Užívatel|Užívatel vloží název, adresu, typ kávy, popr. speciálni nabídku do vyhledávacího pole|
+|2|Užívatel|Vyhledání kaváren dle parametrů je spušteno klikem na tlačítko Request search results|
+|3|Systém|Vráti seznam kaváren, které vyhovují zadání|
+|/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|3a|Systém|Systém vráti prázdny seznam, ak žádna kavárna nevyhoví zadání; zobrazí se hlášení Žádna kavárna nenalezena|
+
+| *Název případu užití:*|\4. Přihlášení do aplikace |
+| Identifikace případu užití: |\4. UC2 |
+|Cíl případu užití: |\4. Přihlášení se do aplikace pro kávové závisláky.|
+|Primárni aktéř(ři): |\4. Osoba|
+| Pomocný aktéř(ři):|\4. -|
+| Vstupní podmínky: |\4. -|
+|Výstupní podmínky: |\4.Přihlášení do aplikace|
+|/7.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Osoba|Spustí volbu Přihlášení.|
+|2|Systém|Zobrazí přihlašovací okenka.|
+|3|Osoba|Zadá přihlašovací jméno a heslo.|
+|4|Osoba|Přihlási osobu do aplikace.|
+|5|Systém||
+||Bod rozšíření|UC3 Editování profilu.|
+|/3. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|5a1|Systém|Pokud není osoba registrována, zobrazí hlášení "Toto přihlašovací jméno neexistuje."|
+|5a2|Systém|Pokud osoba zadá nesprávne přihlašovací jméno/heslo, zobrazí hlášení "Zadali jste špatné přihlašovací jméno/heslo."|
+
+| *Název případu užití:*|\4. Editování profilu |
+| Identifikace případu užití: |\4. UC3 |
+|Cíl případu užití: |\4. Provádení změn ve svém profilu.|
+|Primárni aktéř(ři): |\4. Osoba|
+| Pomocný aktéř(ři):|\4. - |
+| Vstupní podmínky: |\4. Přihlášený uživatel|
+|Výstupní podmínky: |\4. Editovaný profil|
+|/6.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Osoba|Spustí volbu Editování.|
+|2|Systém|Zobrazí okénka pro editaci.|
+|3|Osoba|Provedení změn.|
+|4|Osoba|Klikne na tlačítko Uložit.|
+|5|Systém|Uložení provedených změn.|
+|/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|-|-|-|
+
+
+| *Název případu užití:*|\4. Hodnocení kavárny |
+| Identifikace případu užití: |\4. UC4|
+|Cíl případu užití: |\4. Udelit hodnocení vybrané kavárne|
+|Primárni aktéř(ři): |\4. Uživatel|
+| Pomocný aktéř(ři):|\4. - |
+| Vstupní podmínky: |\4. Přihlášený uživatel|
+|Výstupní podmínky: |\4. Zanecháno hodnocení|
+|/7.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Užívatel|Užívatel vyhledá kavárnu v databáze kaváren (viď. UC1 Vyhledání kaváren)|
+|2|Užívatel|Zvolení kavárny ze seznamu vrácených kaváren dvojklikem|
+|3|Systém|Zobrazí detaily o vybrané kavárne|
+|4|Užívatel|Vloží hodnocení do textového pole a potvrdí klikem na tlačitko|
+|5|Systém|Aktualizuje dosavadní hodnocení a vrací novou hodnotu |
+|6|Systém|Vrácení okna Rating úspešně přidán|
+|/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|2a|Systém|Vypíše "kavárna nenalezena"|
+
+| *Název případu užití:*|\4. Přidávání komentáře ke kavárně |
+| Identifikace případu užití: |\4. UC5|
+|Cíl případu užití: |\4. Přidat komentáře k vybrané kavárne|
+|Primárni aktéř(ři): |\4. Uživatel|
+| Pomocný aktéř(ři):|\4. - |
+| Vstupní podmínky: |\4. Přihlášený uživatel|
+|Výstupní podmínky: |\4. Zanechán komentář|
+|/7.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Užívatel|Užívatel vyhledá kavárnu v databáze kaváren (viď. UC1 Vyhledání kaváren)|
+|2|Užívatel|Zvolení kavárny ze seznamu vrácených kaváren a klik na tlačítko Select|
+|3|Systém|Zobrazí detaily o vybrané kavárne|
+|4|Užívatel|Přidá komentař, uloži|
+|5|Systém|Aktualizace komentařu|
+|6|Systém|Vrácení okna Komenář úspešně přidán|
+|/2.Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|2a|Systém|Vypíše "kavárna nenalezena"|
+
+| *Název případu užití:*|\4. Správa uživatele |
+| Identifikace případu užití: |\4. UC6|
+|Cíl případu užití: |\4. Spravit uživatele|
+|Primárni aktéř(ři): |\4. Spravce|
+| Pomocný aktéř(ři):|\4. - |
+| Vstupní podmínky: |\4. Přihlášený správce|
+|Výstupní podmínky: |\4. Upravený uživatel|
+|/6.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Správce|Správce vyhledá uživatele|
+|2|System|Vypiše informace o uživatele|
+|3|Správce|Spravi|
+|4|System|Aktualizace změn|
+|5|System|Vrácení, změna je uložena.|
+|/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|2a|Systém|Vypíše "Uživatel nenalezen".|
+
+| *Název případu užití:*|\4. Prohližení profilu uživatele |
+| Identifikace případu užití: |\4. UC7 |
+|Cíl případu užití: |\4. Prohlédnout si profil uživatele|
+|Primárni aktéř(ři): |\4. Správce|
+| Pomocný aktéř(ři):|\4. -|
+| Vstupní podmínky: |\4. -|
+|Výstupní podmínky: |\4. Výpis uživatele|
+|/3.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Správce |Vyhleda uživatele|
+|2|Systém  |Vypiše informace|
+|/2.Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|2a|Systém |Vypiše,Uživatel nenalezen|
+
+| *Název případu užití:*|\4. Přidání kavárny  |
+| Identifikace případu užití: |\4. UC8 |
+|Cíl případu užití: |\4. Přidat kavárnu |
+|Primárni aktéř(ři): |\4. Správce|
+| Pomocný aktéř(ři):|\4. -|
+| Vstupní podmínky: |\4. Prihlašený správce|
+|Výstupní podmínky: |\4. Přidaná kavárna|
+|/4.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Správce|přida novou kavárnu|
+|2|Systém |aktualizace|
+|3|Systém |vrácení, změna uložena|
+|/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|-|-|-|
+
+| *Název případu užití:*|\4. Odstranení kavárny  |
+| Identifikace případu užití: |\4. UC9|
+|Cíl případu užití: |\4. Deaktivovat prislušnou kavárnu|
+|Primárni aktéř(ři): |\4. Správce|
+| Pomocný aktéř(ři):|\4. - |
+| Vstupní podmínky: |\4. Přihlašeny správce|
+|Výstupní podmínky: |\4. Kavárna deaktivována|
+|/6. Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Správce|Vyhledá kavárnu |
+|2|Systém|Vypiše kavárnu |
+|3|Správce|Označí kavárnu jako neaktivní.|
+|4|Systém|Aktualizace|
+|5|Systém|Vracení, změna uložena|
+|/2.Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|2a|Systém|Vracení,taková kavárna neexistuje|
+
+| *Název případu užití:*|\4. Registrace osoby  |
+| Identifikace případu užití: |\4. UC10|
+|Cíl případu užití: |\4. Registrace osoby|
+|Primárni aktéř(ři): |\4. Osoba|
+| Pomocný aktéř(ři):|\4. -|
+| Vstupní podmínky: |\4. -|
+|Výstupní podmínky: |\4. Registrovaný uživatel|
+|/5.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
+|1|Systém |ukaže panel registrace|
+|2|Osoba|vyplni registrace|
+|3|Systém |aktualizace|
+|4|Systém |vracení, je osoba uložena|
+|/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
+|4a|Systém|Špatně vyplněna registrace|
+
+
+
