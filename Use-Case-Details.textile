@@ -13,7 +13,7 @@ h1. Use Case Details
 
 h2. UC1. Vyhledání kaváren.
 
-| *Název případu užití:*|\4. *Vyhledání kaváren* |
+| *Název případu užití:*|\4. Vyhledání kaváren |
 | Identifikace případu užití: |\4. UC1|
 |Cíl případu užití: |\4. Nalézt požadovanú kavárnu v databázi kaváren |
 |Primárni aktéř(ři): |\4. Uživatel|
