@@ -1,4 +1,18 @@
 
+h1. Use Case Details
+* UC1 - "Vyhledání kaváren":https://github.com/Gekocius/cafe/wiki/Use-Case-Details/_edit#uc1-vyhled%C3%A1n%C3%AD-kav%C3%A1ren
+* UC2 - 
+* UC3 -
+* UC4 - 
+* UC5 -
+* UC6 -
+* UC7 -
+* UC8 -
+* UC9 -
+* UC10 - 
+
+h2. UC1. Vyhledání kaváren.
+
 | *Název případu užití:*|\4. *Vyhledání kaváren* |
 | Identifikace případu užití: |\4. UC1|
 |Cíl případu užití: |\4. Nalézt požadovanú kavárnu v databázi kaváren |
@@ -12,6 +26,8 @@
 |3|Systém|Vráti seznam kaváren, které vyhovují zadání|
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |3a|Systém|Systém vráti prázdny seznam, ak žádna kavárna nevyhoví zadání; zobrazí se hlášení Žádna kavárna nenalezena|
+
+h2. UC2. Přihlášení do aplikace.
 
 | *Název případu užití:*|\4. Přihlášení do aplikace |
 | Identifikace případu užití: |\4. UC2 |
@@ -31,6 +47,8 @@
 |5a1|Systém|Pokud není osoba registrována, zobrazí hlášení "Toto přihlašovací jméno neexistuje."|
 |5a2|Systém|Pokud osoba zadá nesprávne přihlašovací jméno/heslo, zobrazí hlášení "Zadali jste špatné přihlašovací jméno/heslo."|
 
+h2. UC3. Editování profilu.
+
 | *Název případu užití:*|\4. Editování profilu |
 | Identifikace případu užití: |\4. UC3 |
 |Cíl případu užití: |\4. Provádení změn ve svém profilu.|
@@ -46,6 +64,8 @@
 |5|Systém|Uložení provedených změn.|
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |-|-|-|
+
+h2. UC4. Hodnocení kavárny.
 
 
 | *Název případu užití:*|\4. Hodnocení kavárny |
@@ -65,6 +85,8 @@
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |2a|Systém|Vypíše "kavárna nenalezena"|
 
+h2. UC5. Přidávání komentáře ke kavárně.
+
 | *Název případu užití:*|\4. Přidávání komentáře ke kavárně |
 | Identifikace případu užití: |\4. UC5|
 |Cíl případu užití: |\4. Přidat komentáře k vybrané kavárne|
@@ -82,6 +104,8 @@
 |/2.Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |2a|Systém|Vypíše "kavárna nenalezena"|
 
+h2. UC6. Správa uživatele. 
+
 | *Název případu užití:*|\4. Správa uživatele |
 | Identifikace případu užití: |\4. UC6|
 |Cíl případu užití: |\4. Spravit uživatele|
@@ -98,6 +122,8 @@
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |2a|Systém|Vypíše "Uživatel nenalezen".|
 
+h2. UC7.  Prohližení profilu uživatele.
+
 | *Název případu užití:*|\4. Prohližení profilu uživatele |
 | Identifikace případu užití: |\4. UC7 |
 |Cíl případu užití: |\4. Prohlédnout si profil uživatele|
@@ -110,6 +136,8 @@
 |2|Systém  |Vypiše informace|
 |/2.Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |2a|Systém |Vypiše,Uživatel nenalezen|
+
+h2. UC8. Přidání kavárny. 
 
 | *Název případu užití:*|\4. Přidání kavárny  |
 | Identifikace případu užití: |\4. UC8 |
@@ -124,6 +152,8 @@
 |3|Systém |vrácení, změna uložena|
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |-|-|-|
+
+h2. UC9. Odstranení kavárny.
 
 | *Název případu užití:*|\4. Odstranení kavárny  |
 | Identifikace případu užití: |\4. UC9|
@@ -140,6 +170,8 @@
 |5|Systém|Vracení, změna uložena|
 |/2.Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |2a|Systém|Vracení,taková kavárna neexistuje|
+
+h2. UC10. Registrace osoby.
 
 | *Název případu užití:*|\4. Registrace osoby  |
 | Identifikace případu užití: |\4. UC10|
