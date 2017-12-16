@@ -1,11 +1,11 @@
 # Informační systém pro kávové závisláky
-# Podmínky
+## Podmínky
 1. Use Case
 2. Detailní Use Cas
 3. Class diagram
 4. BPMN
 5. Wireframes
-# Členy týmu
+##  Členy týmu
 * Daniel Vrána 
 *  David Fuchs 
 *  Miroslav Leško 
