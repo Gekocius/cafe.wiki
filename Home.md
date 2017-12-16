@@ -1,5 +1,4 @@
-# Téma
- Project je věnovány informačnímu systému pro kávové závisláky 
+# Informační systém pro kávové závisláky
 # Podmínky
 1. Use Case
 2. Detailní Use Cas
