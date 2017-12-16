@@ -1,6 +1,6 @@
 
 h1. Use Case Details
-* UC1 - "Vyhledání kaváren":https://github.com/Gekocius/cafe/wiki/Use-Case-Details/_edit#uc1-vyhled%C3%A1n%C3%AD-kav%C3%A1ren
+* UC1 - "Vyhledání kaváren":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc1-vyhled%C3%A1n%C3%AD-kav%C3%A1ren
 * UC2 - "Přihlášení do aplikace":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc2-p%C5%99ihl%C3%A1%C5%A1en%C3%AD-do-aplikace
 * UC3 - "Editování profilu":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc3-editov%C3%A1n%C3%AD-profilu
 * UC4 - "Hodnocení kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc4-hodnocen%C3%AD-kav%C3%A1rny
