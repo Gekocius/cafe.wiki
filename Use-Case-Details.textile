@@ -171,7 +171,7 @@ h2. UC9. Odstranení kavárny.
 |/2.Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |2a|Systém|Vracení,taková kavárna neexistuje|
 
-h2. UC10. Registrace osoby.
+h2. UC10. Registrace uživatele.
 
 | *Název případu užití:*|\4. Registrace uživatel  |
 | Identifikace případu užití: |\4. UC10|
