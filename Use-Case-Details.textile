@@ -9,7 +9,7 @@ h1. Use Case Details
 * UC7 - "Prohližení profilu uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc7--prohli%C5%BEen%C3%AD-profilu-u%C5%BEivatele
 * UC8 - "Přidání kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc8-p%C5%99id%C3%A1n%C3%AD-kav%C3%A1rny
 * UC9 - "Odstranení kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc9-odstranen%C3%AD-kav%C3%A1rny
-* UC10 - "Registrace osoby":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc10-registrace-osoby
+* UC10 - "Registrace uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc10-registrace-osoby
 
 h2. UC1. Vyhledání kaváren.
 
@@ -21,8 +21,8 @@ h2. UC1. Vyhledání kaváren.
 | Vstupní podmínky: |\4. -|
 |Výstupní podmínky: |\4. Seznam kaváren |
 |/4.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
-|1|Užívatel|Užívatel vloží název, adresu, typ kávy, popr. speciálni nabídku do vyhledávacího pole|
-|2|Užívatel|Vyhledání kaváren dle parametrů je spušteno klikem na tlačítko Request search results|
+|1|Uživatel|Uživatel vloží název, adresu, typ kávy, popr. speciálni nabídku do vyhledávacího pole|
+|2|Uživatel|Vyhledání kaváren dle parametrů je spušteno klikem na tlačítko Request search results|
 |3|Systém|Vráti seznam kaváren, které vyhovují zadání|
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |3a|Systém|Systém vráti prázdny seznam, ak žádna kavárna nevyhoví zadání; zobrazí se hlášení Žádna kavárna nenalezena|
@@ -32,35 +32,35 @@ h2. UC2. Přihlášení do aplikace.
 | *Název případu užití:*|\4. Přihlášení do aplikace |
 | Identifikace případu užití: |\4. UC2 |
 |Cíl případu užití: |\4. Přihlášení se do aplikace pro kávové závisláky.|
-|Primárni aktéř(ři): |\4. Osoba|
+|Primárni aktéř(ři): |\4. Uživatel|
 | Pomocný aktéř(ři):|\4. -|
 | Vstupní podmínky: |\4. -|
 |Výstupní podmínky: |\4.Přihlášení do aplikace|
 |/7.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
-|1|Osoba|Spustí volbu Přihlášení.|
+|1|Uživatel|Spustí volbu Přihlášení.|
 |2|Systém|Zobrazí přihlašovací okenka.|
-|3|Osoba|Zadá přihlašovací jméno a heslo.|
-|4|Osoba|Přihlási osobu do aplikace.|
+|3|Uživatel|Zadá přihlašovací jméno a heslo.|
+|4|Uživatel|Přihlási uživatele do aplikace.|
 |5|Systém||
 ||Bod rozšíření|UC3 Editování profilu.|
 |/3. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
-|5a1|Systém|Pokud není osoba registrována, zobrazí hlášení "Toto přihlašovací jméno neexistuje."|
-|5a2|Systém|Pokud osoba zadá nesprávne přihlašovací jméno/heslo, zobrazí hlášení "Zadali jste špatné přihlašovací jméno/heslo."|
+|5a1|Systém|Pokud není uživatel registrovány, zobrazí hlášení "Toto přihlašovací jméno neexistuje."|
+|5a2|Systém|Pokud uživatel zadá nesprávne přihlašovací jméno/heslo, zobrazí hlášení "Zadali jste špatné přihlašovací jméno/heslo."|
 
 h2. UC3. Editování profilu.
 
 | *Název případu užití:*|\4. Editování profilu |
 | Identifikace případu užití: |\4. UC3 |
 |Cíl případu užití: |\4. Provádení změn ve svém profilu.|
-|Primárni aktéř(ři): |\4. Osoba|
+|Primárni aktéř(ři): |\4. Uživatel|
 | Pomocný aktéř(ři):|\4. - |
 | Vstupní podmínky: |\4. Přihlášený uživatel|
 |Výstupní podmínky: |\4. Editovaný profil|
 |/6.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
-|1|Osoba|Spustí volbu Editování.|
+|1|Uživatel|Spustí volbu Editování.|
 |2|Systém|Zobrazí okénka pro editaci.|
-|3|Osoba|Provedení změn.|
-|4|Osoba|Klikne na tlačítko Uložit.|
+|3|Uživatel|Provedení změn.|
+|4|Uživatel|Klikne na tlačítko Uložit.|
 |5|Systém|Uložení provedených změn.|
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |-|-|-|
@@ -173,18 +173,18 @@ h2. UC9. Odstranení kavárny.
 
 h2. UC10. Registrace osoby.
 
-| *Název případu užití:*|\4. Registrace osoby  |
+| *Název případu užití:*|\4. Registrace uživatel  |
 | Identifikace případu užití: |\4. UC10|
-|Cíl případu užití: |\4. Registrace osoby|
-|Primárni aktéř(ři): |\4. Osoba|
+|Cíl případu užití: |\4. Registrace uživatele|
+|Primárni aktéř(ři): |\4. Uživatel|
 | Pomocný aktéř(ři):|\4. -|
 | Vstupní podmínky: |\4. -|
 |Výstupní podmínky: |\4. Registrovaný uživatel|
 |/5.Základní scénař:| *Krok* | *Role*|\2. *Akce*|
 |1|Systém |ukaže panel registrace|
-|2|Osoba|vyplni registrace|
+|2|Uživatel|vyplni registrace|
 |3|Systém |aktualizace|
-|4|Systém |vracení, je osoba uložena|
+|4|Systém |vracení, je uživatel uloženy|
 |/2. Alternativní scénař(e):| *Krok* | *Role*|\2. *Akce*|
 |4a|Systém|Špatně vyplněna registrace|
 
