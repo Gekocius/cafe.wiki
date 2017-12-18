@@ -13,7 +13,7 @@ h1. Use Case Details
 
 h2. UC1. Vyhledání kaváren.
 
-| *Název případu užití: *|\4. Vyhledání kaváren |
+| *Název případu užití:*|\4. Vyhledání kaváren |
 | Identifikace případu užití: |\4. UC1|
 |Cíl případu užití: |\4. Nalézt požadovanou kavárnu v databázi kaváren |
 |Primární aktér(ři): |\4. Uživatel|
@@ -29,7 +29,7 @@ h2. UC1. Vyhledání kaváren.
 
 h2. UC2. Přihlášení do aplikace.
 
-| *Název případu užití: *|\4. Přihlášení do aplikace |
+| *Název případu užití:*|\4. Přihlášení do aplikace |
 | Identifikace případu užití: |\4. UC2 |
 |Cíl případu užití: |\4. Přihlášení se do aplikace pro kávové závisláky.|
 |Primární aktér(ři): |\4. Uživatel|
@@ -49,7 +49,7 @@ h2. UC2. Přihlášení do aplikace.
 
 h2. UC3. Editování profilu.
 
-| *Název případu užití: *|\4. Editování profilu |
+| *Název případu užití:*|\4. Editování profilu |
 | Identifikace případu užití: |\4. UC3 |
 |Cíl případu užití: |\4. Provádění změn ve svém profilu.|
 |Primární aktér(ři): |\4. Uživatel|
@@ -68,7 +68,7 @@ h2. UC3. Editování profilu.
 h2. UC4. Hodnocení kavárny.
 
 
-| *Název případu užití: *|\4. Hodnocení kavárny |
+| *Název případu užití:*|\4. Hodnocení kavárny |
 | Identifikace případu užití: |\4. UC4|
 |Cíl případu užití: |\4. Udělit hodnocení vybrané kavárně|
 |Primární aktér(ři): |\4. Uživatel|
@@ -87,7 +87,7 @@ h2. UC4. Hodnocení kavárny.
 
 h2. UC5. Přidávání komentáře ke kavárně.
 
-| *Název případu užití: *|\4. Přidávání komentáře ke kavárně |
+| *Název případu užití:*|\4. Přidávání komentáře ke kavárně |
 | Identifikace případu užití: |\4. UC5|
 |Cíl případu užití: |\4. Přidat komentáře k vybrané kavárně|
 |Primární aktér(ři): |\4. Uživatel|
@@ -106,7 +106,7 @@ h2. UC5. Přidávání komentáře ke kavárně.
 
 h2. UC6. Správa uživatele. 
 
-| *Název případu užití: *|\4. Správa uživatele |
+| *Název případu užití:*|\4. Správa uživatele |
 | Identifikace případu užití: |\4. UC6|
 |Cíl případu užití: |\4. Spravit uživatele|
 |Primární aktér(ři): |\4. Správce|
@@ -124,7 +124,7 @@ h2. UC6. Správa uživatele.
 
 h2. UC7.  Prohlížení profilu uživatele.
 
-| *Název případu užití: *|\4. Prohlížení profilu uživatele |
+| *Název případu užití:*|\4. Prohlížení profilu uživatele |
 | Identifikace případu užití: |\4. UC7 |
 |Cíl případu užití: |\4. Prohlédnout si profil uživatele|
 |Primární aktér(ři): |\4. Správce|
@@ -139,7 +139,7 @@ h2. UC7.  Prohlížení profilu uživatele.
 
 h2. UC8. Přidání kavárny. 
 
-| *Název případu užití: *|\4. Přidání kavárny  |
+| *Název případu užití:*|\4. Přidání kavárny  |
 | Identifikace případu užití: |\4. UC8 |
 |Cíl případu užití: |\4. Přidat kavárnu |
 |Primární aktér(ři): |\4. Správce|
@@ -155,7 +155,7 @@ h2. UC8. Přidání kavárny.
 
 h2. UC9. Odstranění kavárny.
 
-| *Název případu užití: *|\4. Odstranění kavárny |
+| *Název případu užití:*|\4. Odstranění kavárny |
 | Identifikace případu užití: |\4. UC9|
 |Cíl případu užití: |\4. Deaktivovat příslušnou kavárnu|
 |Primární aktér(ři): |\4. Správce|
@@ -173,7 +173,7 @@ h2. UC9. Odstranění kavárny.
 
 h2. UC10. Registrace uživatele.
 
-| *Název případu užití: *|\4. Registrace uživatel  |
+| *Název případu užití:*|\4. Registrace uživatel  |
 | Identifikace případu užití: |\4. UC10|
 |Cíl případu užití: |\4. Registrace uživatele|
 |Primární aktér(ři): |\4. Uživatel|
