@@ -6,7 +6,7 @@ h1. Use Case Details
 * UC4 - "Hodnocení kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc4-hodnocen%C3%AD-kav%C3%A1rny
 * UC5 - "Přidávání komentáře ke kavárně":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc5-p%C5%99id%C3%A1v%C3%A1n%C3%AD-koment%C3%A1%C5%99e-ke-kav%C3%A1rn%C4%9B
 * UC6 - "Správa uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc6-spr%C3%A1va-u%C5%BEivatele
-* UC7 - "Prohlížení profilu uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc7--prohli%C5%BEen%C3%AD-profilu-u%C5%BEivatele
+* UC7 - "Prohlížení profilu uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc7--prohl%C3%AD%C5%BEen%C3%AD-profilu-u%C5%BEivatele
 * UC8 - "Přidání kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc8-p%C5%99id%C3%A1n%C3%AD-kav%C3%A1rny
 * UC9 - "Odstranění kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc9-odstran%C4%9Bn%C3%AD-kav%C3%A1rny
 * UC10 - "Registrace uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc10-registrace-u%C5%BEivatele
