@@ -8,7 +8,7 @@ h1. Use Case Details
 * UC6 - "Správa uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc6-spr%C3%A1va-u%C5%BEivatele
 * UC7 - "Prohlížení profilu uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc7--prohli%C5%BEen%C3%AD-profilu-u%C5%BEivatele
 * UC8 - "Přidání kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc8-p%C5%99id%C3%A1n%C3%AD-kav%C3%A1rny
-* UC9 - "Odstranění kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc9-odstranen%C3%AD-kav%C3%A1rny
+* UC9 - "Odstranění kavárny":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc9-odstran%C4%9Bn%C3%AD-kav%C3%A1rny
 * UC10 - "Registrace uživatele":https://github.com/Gekocius/cafe/wiki/Use-Case-Details#uc10-registrace-u%C5%BEivatele
 
 h2. UC1. Vyhledání kaváren.
